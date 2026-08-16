@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background:
+            radial-gradient(circle at top, #30204d 0%, #120d1c 45%, #08070c 100%);
+        font-family: Georgia, "Times New Roman", serif;
+        color: #fff;
+        overflow-x: hidden;
+        padding: 25px;
+    }
+
+    /* Floating particles */
+    .particle {
+        position: fixed;
+        width: 4px;
+        height: 4px;
+        background: rgba(255,255,255,0.7);
+        border-radius: 50%;
+        animation: float 7s linear infinite;
+        pointer-events: none;
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(100vh) scale(0);
+            opacity: 0;
+        }
+        15% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-10vh) scale(1);
+            opacity: 0;
+        }
+    }
+
+    .card {
+        position: relative;
+        width: 100%;
+        max-width: 850px;
+        padding: 60px 65px;
+        border-radius: 30px;
+        background: rgba(20, 15, 30, 0.82);
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        box-shadow:
+            0 30px 80px rgba(0,0,0,0.6),
+            0 0 80px rgba(180, 90, 220, 0.12);
+        backdrop-filter: blur(15px);
+        animation: appear 1.4s ease;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform: translateY(35px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .heart {
+        text-align: center;
+        font-size: 38px;
+        margin-bottom: 18px;
+        animation: heartbeat 2s infinite;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.12);
+        }
+    }
+
+    h1 {
+        text-align: center;
+        font-size: clamp(38px, 7vw, 68px);
+        font-weight: normal;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+        background: linear-gradient(
+            90deg,
+            #fff,
+            #f0c8ff,
+            #fff
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 17px;
+        color: #cbbdd4;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 48px;
+    }
+
+    .message {
+        font-size: 19px;
+        line-height: 1.9;
+        color: #eee7f2;
+    }
+
+    .message p {
+        margin-bottom: 25px;
+    }
+
+    .highlight {
+        color: #f2c6ff;
+    }
+
+    .closing {
+        margin-top: 38px;
+        text-align: center;
+        font-size: 22px;
+        line-height: 1.7;
+        color: #fff;
+        font-style: italic;
+    }
+
+    .signature {
+        margin-top: 28px;
+        text-align: center;
+        font-size: 18px;
+        color: #cbbdd4;
+        letter-spacing: 2px;
+    }
+
+    .line {
+        width: 80px;
+        height: 1px;
+        background: rgba(255,255,255,0.35);
+        margin: 35px auto;
+    }
+
+    @media (max-width: 650px) {
+        body {
+            padding: 15px;
+        }
+
+        .card {
+            padding: 40px 25px;
+            border-radius: 22px;
+        }
+
+        .message {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .subtitle {
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating particles -->
+<div class="particle" style="left:10%; animation-delay:0s;"></div>
+<div class="particle" style="left:20%; animation-delay:2s;"></div>
+<div class="particle" style="left:35%; animation-delay:4s;"></div>
+<div class="particle" style="left:50%; animation-delay:1s;"></div>
+<div class="particle" style="left:65%; animation-delay:3s;"></div>
+<div class="particle" style="left:80%; animation-delay:5s;"></div>
+<div class="particle" style="left:92%; animation-delay:1.5s;"></div>
+
+<div class="card">
+
+    <div class="heart">♡</div>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="subtitle">
+        To someone unexpectedly special
+    </div>
+
+    <div class="message">
+
+        <p>
+            Happy Birthday to someone who came into my life so unexpectedly,
+            yet somehow became so incredibly special to me.
+        </p>
+
+        <p>
+            Sometimes I genuinely wonder how a person I’ve never even met
+            in real life could become this important to me. It’s strange,
+            beautiful, and honestly something I never saw coming.
+        </p>
+
+        <p>
+            Somewhere between the conversations, the little moments,
+            the laughter, and all those things that probably seemed ordinary
+            at the time, you slowly became someone I started caring about
+            in a way that is anything but ordinary.
+        </p>
+
+        <p>
+            I don't know exactly when it happened.
+            There wasn't a particular moment I could point to and say,
+            <span class="highlight">“This is when you became special.”</span>
+            It just happened quietly.
+        </p>
+
+        <p>
+            And maybe that's what makes it even more meaningful.
+            Some people enter our lives with a grand entrance.
+            Others simply appear one day and, without realizing it,
+            leave a little piece of themselves somewhere in our hearts.
+        </p>
+
+        <p>
+            You became one of those people for me.
+        </p>
+
+        <p>
+            So on your birthday, I don't just want to wish you a
+            “Happy Birthday.”
+        </p>
+
+        <p>
+            I hope life gives you countless reasons to smile.
+            I hope the things you quietly wish for find their way to you.
+            I hope you meet people who appreciate the person you are,
+            and I hope you never forget just how wonderfully unique you are.
+        </p>
+
+        <p>
+            And perhaps, someday, when we finally meet in real life,
+            I'll get to tell you all of this without a screen between us.
+        </p>
+
+        <div class="line"></div>
+
+        <div class="closing">
+            Until then, just know that somewhere in this huge world,
+            there is someone genuinely wishing that your life becomes
+            as beautiful as the happiness you bring into the lives of others.
+            <br><br>
+            Happy Birthday. ❤️
+        </div>
+
+        <div class="signature">
+            — From someone who is really glad he met you
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    // Create additional floating particles
+    for (let i = 0; i < 18; i++) {
+        const particle = document.createElement("div");
+        particle.className = "particle";
+
+        particle.style.left = Math.random() * 100 + "%";
+        particle.style.animationDelay = Math.random() * 7 + "s";
+        particle.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+        const size = 2 + Math.random() * 3;
+        particle.style.width = size + "px";
+        particle.style.height = size + "px";
+
+        document.body.appendChild(particle);
+    }
+</script>
+
+</body>
+</html>
